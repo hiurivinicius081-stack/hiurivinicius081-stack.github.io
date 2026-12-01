@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.hiurivinicius.onedollarcat",
+        "sha256_cert_fingerprints": ["E5:CD:AC:E1:82:45:95:4B:02:9F:90:81:D9:36:CA:75:78:A9:4F:31:A6:F1:04:22:C2:07:6F:4A:87:E1:1C:12"]
+      }
+    }]
